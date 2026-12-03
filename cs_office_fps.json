@@ -1,0 +1,2546 @@
+[
+    {
+        "original": "materials/models/props/de_nuke/floodlight.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/table_meeting.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_winteroffensive_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_f.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_22_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/brick/brickwall031b_snow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/screen.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/brick/brickwall_snow01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_spectrum_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/soap_dispenser.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/clipboardholder01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/rock/rock4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_crates/wooden_fruit_crate_01_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_glove_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/ad_laptop/ad_laptop_body.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalana_blue_and_light_orange.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal2_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/rock/rock2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_e.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_doors/offdra.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/ceiling/hr_c/hr_ceiling_tile_001_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/upholstery/upholstery4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_spectrum2_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_27_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/concrete/cinderwall03b_cheap.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/concrete/concreteceiling001a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/concrete/concretefloor011a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/concrete/offflrasnow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/cs_havana/metalfence007a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/cs_italy/ground/tile_floor_diamond_1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/inventory_items/skillgroups/skillgroups_dangerzone.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_28_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_light_blue_and_red.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_green_with_red_head.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_train/train_brick_wall_01_bump.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/cs_office/office_shipping_crate_02_wood_snow_blend.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_blend_floortile_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_blend_plaster_white_01b2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_blend_plaster_white_02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_blend_rollupdoor_metal_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_lights/dust_hanging_light_02_on.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_overlay_sign_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_plaster_06.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_plaster_06b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_plaster_06c.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_plaster_09.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/rollup_door_001/rollup_door_001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_plaster_09b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_dust/hr_dust/hr_dust_plaster_18_bounce.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_nuke/nuke_beam_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_nuke/nuke_walloffice_01_wood.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_train/train_cement_step_04.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/asphalt/asphalt1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_32_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/asphalt/asphalt2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/sofa_chair.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_bravo_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/asphalt/asphalt3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/asphalt/asphalt4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/asphalt/asphalt5.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_office/office_props.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/asphalt/asphalt6.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_shadow_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_overlay_cards/crates_dishes_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/bookshelf1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/ashtray_stand001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/upholstery/upholstery3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_crates/dust_shipping_crate_tarp_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/upholstery/upholstery2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/scorch1_projected_triplanar.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/scorch/scorch3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/scorch/scorch2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal3_thin.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_gamma2_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/light_security.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/sheetrock/sheetrock3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/sheetrock/sheetrock2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/table_folding.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_30_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_street/firehydrant.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_dangerzone_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_fortifications/traffic_barrier001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_awnings/dust_awning_02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_glove_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_vehicles/dust_300d_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_splash.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cs_decal_security.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/box_office_indoor_32.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/props/sign_gate5.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_25_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_horizon_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/ladder_office.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/brick/brick1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/brick/brick1_red.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/brick/brick2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_gamma_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/brick/brick2_red.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/brick/brick3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/ui/retakes/retakes_blocker_dynamic.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/brick/brick3_red.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cardboard/cardboard1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/manhackcut.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cardboard/cardboard2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope_hlalyx.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/computer/computer1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/computer/computer2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_l.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/computer/computer3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_k.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/computer/computer4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_wasteland/coolingtank02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/concrete/concrete1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/concrete/concrete2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/concrete/concrete3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/screenb.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/offpaintingo.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/concrete/concrete4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_31_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/concrete/concrete5.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cs_decal_level_a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cs_decal_level_b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cs_decal_line_curve.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/metal/drtrime.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/cs_decal_line_straight.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalgraffiti001b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalgraffiti001c.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalgraffiti001d.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalgraffiti007a_cs.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_22_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalgraffiti045a_cs.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalgraffiti049a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalmetalmanhole004a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalpapers01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalpapers03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_vehicles/dust_300d_wheel_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalsigndanger001c.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/file_cabinet1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/decalsigndanger001e.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_vostok/electrical_boxes_snow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_equipment/firepipe02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_electric_panel/dust_electric_panel_cover_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_crates/dust_shipping_crate_tarp_02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/upholstery/upholstery1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_breakout_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_downtown/metal_door.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_fences/dust_chainlink_fence_001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_dust2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/manhackcut2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plaster/plaster1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/manhackcut3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal1_flipped_grazing.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_revolver_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal1_grazing.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal1_thin.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/plaster/offwllb.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/books.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal2_grazing.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal2_thin.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/metal4_thin.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/steel01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/overlays/cs_sign_no_weapons.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/steel02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/steel03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/metal/steel04.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/molotovscorch.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/offrestmens.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/offrestwomens.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/nuke_office_props/nuke_office_props_001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_assault/camera.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/paintball/paintball_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/paintball/paintball_02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_gamma_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/cs2_drop_crate/decals/cs2_drop_crate_decal_community_33_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/paintball/paintball_03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_31_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/paintball/paintball_04.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/paper_towel_dispenser.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/paintball/paintball_05.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/paintball/paintball_06.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plaster/plaster2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plaster/plaster3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_doorframes/dust_doorframes_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plaster/plaster4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plastic/plastic1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_black_white_head.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plastic/plastic2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plastic/plastic3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/gutter_pipe.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/plastic/plastic4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/shelves_metal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/rescue_zone_stripe.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/rescue_zone_text.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/rock/rock1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/rock/rock3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/runner_mat_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/scorch/scorch1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/sheetrock/sheetrock1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/sheetrock/sheetrock4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/exit_sign001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/snow/snow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/snow/snow1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/snow/snow2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/sprays/playerspraydecal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/system/rt_decal_impact_wound_stub.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/tile/tile1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_white.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/tile/tile2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_prodigy/lighthanging.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/tile/tile3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/tile/tile4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/stone/stonetrim003a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/tile/tile5.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/upholstery/upholstery5.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/wood/wood_int_09.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/wood/wood1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/wood/wood2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/wood/wood3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/printer.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/wood/wood3_grazing.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/chainlink_fence_001/chainlink_fence_001_painted.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/decals/wood/wood4.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_g.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_d.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/radio.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_clutch_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/grass/grasstile.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/ground/blendblacktop_blacktopdry.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/ground/blendsnow_blacktop.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/ground/snow01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_winteroffensive_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/metal/drtrimb.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/metal/drtrimc.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/metal/hr_metal/rollup_door_001_grey.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/metal/prodibeama.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chick_yellow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chick_yellow_fur.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_black.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/lamps_off.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_black_with_red_head.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_hr_oil_drum/dust_hr_oil_drum_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_blue.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_dark_orange.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_grey.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_orange_blue_neck.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_tan.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_white.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_shelf/dust_shelf_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_yellow_and_red.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_catalan_yellow_red_gradient.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_black_with_white_head.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/tile/urban_tilefloor02a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_blue.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/snowmana.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_blue_yellow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_brown.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_brown_with_black_wing_tips.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_green.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_orange_white_blue.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_orange_with_black_stripes.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_pink.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_white_black_head_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_dangerzone_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_polish_white_with_black_wing_tips.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_roasted.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_roasted_silkie.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_inferno.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_aqua_with_yellow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_blue_with_red_beard.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_brown.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/sconce02a_on.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_leopard.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_orange.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_purple.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_red.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/file_cabinet1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken/chicken_silkie_red_beetle.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken_feed/chicken_feeder.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/popcan03a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken_feed/chicken_feeder_bottle.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/plastic_junk001a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/chicken_feed/chicken_feeder_bottle_empty.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/file_cabinet3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/cs_italy/market_dolly01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_fairgrounds/fairgrounds_flagpole02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/inventory_items/skillgroups/skillgroups.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/inventory_items/skillgroups/skillgroups_wingman.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/nest/basket.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/nest/basket_hay.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/truck_nuke.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/cs2_drop_crate/cs2_drop_crate_01a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/cs2_drop_crate/decals/cs2_drop_crate_decal_community_34_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/projector.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/cs2_drop_crate/decals/cs2_drop_crate_decal_community_35_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/cs2_drop_crate/decals/cs2_drop_crate_decal_community_36_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_gamma2_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_25_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/cs2_drop_crate/decals/cs2_drop_crate_decal_community_37_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_bravo_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal1_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal1_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal1_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal2_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal2_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal3_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal3_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal3_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/popcan02a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_bravo_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_breakout_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/plaster/plaster_int_15b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_breakout_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma2_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma2_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma2_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_doors/dust_door_46x106_02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/office_wall01_snow.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma3_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma3_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_tire/hr_dust_tire001_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma3_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/furniture_wood01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_wildfire_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_chroma_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_clutch_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_clutch_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_22_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_train.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_23_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_23_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_23_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_24_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_24_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_24_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_25_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_26_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_doors/door_keycard_scan_doorknob.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_26_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_26_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_spectrum2_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_27_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_spectrum2_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_27_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_28_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_28_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_29_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_29_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_vehicles/semi_trailer.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_29_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_30_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_30_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_31_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_32_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_generic_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_32_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/nuke_fire_extinguisher/nuke_fire_extinguisher_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_dangerzone_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_gamma2_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_gamma_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aus2025_promo_de_dust2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_glove_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_horizon_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_horizon_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_huntsman_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_huntsman_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_huntsman_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_hydra_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_hydra_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_hydra_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_phoenix_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_phoenix_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/metal_door_001/metal_door_001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_phoenix_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_revolver_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_revolver_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_shadow_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_shadow_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_spectrum_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_spectrum_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_vanguard_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_vanguard_decal.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_vanguard_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_vents/borealis_vent001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_wildfire_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/rolling_gate.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_wildfire_side.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_winteroffensive_base.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope_stockholm2021_challengers.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/chair_cafeteria.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope_stockholm2021_contenders.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/crates/patch_envelope/patch_envelope_stockholm2021_legends.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_assault/floodlight02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_assault/wall_vent.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_militia/boxes1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/poster_backing.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/awning_long.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_lighting/light_shop_off.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/cabinet_kitchen.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aus2025_promo_de_inferno.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/cabinet_overhead.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/cabinet_sink.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_doors/doorknobround.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_pottery/dust_terracotta_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/chair_office.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/circuit_boards.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/clouds2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/coffee_mug.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/coffee_mug2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/coffee_mug3.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/computer.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/popcan01a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_awnings/dust_awning_fabric_ripped_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/computer_case.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_anubis.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/computer_case_inside.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/computer_case_p.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/exit_ceiling.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/file_box.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/bench001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/ladder.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/light_ceiling.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_nuke.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/light_ceiling_off.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/light_inset.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/light_security2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/microwave.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/offcorkboarda.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/office_building_number.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/offpaintinga.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/cashregister01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/offpaintingl.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/paperbox_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/phone.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/plant01a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/projector_off.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/projector_p.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/radio_p.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/railing_all.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/security_desk.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/shelves_stuff.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_inferno.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/snowmanb.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/snowmanc.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/tv_plasma.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/vending_machine.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/vending_machine_off.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/sofa01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_ac_unit/dust_ac_unit_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_access_panels/dust_access_panel_03_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_awnings/dust_awning_fabric_frame_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/acvent05.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_breeze_blocks/dust_breeze_blocks_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_cart/dust_cart_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_crates/dust_shipping_crate_01_wood_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_crates/dust_shipping_crate_02_wood_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_doorframes/dust_doorframes_02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_doors/dust_rollupdoor_frame_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_electric_panel/dust_electric_panel_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_garbage_container/dust_garbage_dumpster_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_laundry_pole/dust_laundry_pole_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/vehicle/rubbertrainfloor001a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_pottery/dust_terracotta_02_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_satellite_dish/dust_satellite_dish_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_trims/hr_dust_roof_trim001_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_trims/hr_dust_stairs001_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_vents/dust_wall_vents_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/sprays/spray_plane.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_wires/dust_wire_attachments_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_dust2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/dust_wires/dust_wires_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_mirage.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/clock.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/electricalbox01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/electricalbox02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/chainlink_fence_001/chainlink_fence_001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/chainlink_fence_001/chainlink_fence_wire_001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_nuke/hr_nuke/nuke_light_fixture/nuke_light_fixture_pole_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_overpass/balloon_color.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_train/light_inset.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_c17/cagebulb01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_fairgrounds/fairgrounds_flagpole01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_fairgrounds/fairgrounds_flagpole03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_fairgrounds/trailer_message_board.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_ancient.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/bucket_tools.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/chair_office2.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/chairlobby01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/clipboard01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/copymachine01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/corkboardverticle01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/dish_soap.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/acvent04.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/drinking_fountain.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/lamps_on.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/hotel_ceiling_firealarm001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_c.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_d.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_f.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_h.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/hotel_rooftop_equip001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_i.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_j.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_k.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_landscape_l.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_c.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_e.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aus2025_promo_de_anubis.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_g.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_h.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_i.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/dumpster.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/painting_portrait_j.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/paper_tray.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/sconce02a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/styrofoam_cups.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/table_cafeteria.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_anubis.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/woodfurniture01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/food_used.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/sprites/physbeam.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_lighting/light_shop.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_pipes/hotel_pipes.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_pipes/pipeset02d_512_001a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_pipes/pipeset08d_128_001a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_plants/plantairport01_super.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/acunit01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/acunit1.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_rooftop/acvent03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_street/mail_dropbox.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/elevator_parts001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/emergency_light001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/hotel_chair001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/plaster/urban_plasterwall_05a_nobump.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/telephone_pole001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_urban/telephone_pole_addons001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_vehicles/flatnose_truck.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_vehicles/police_cab_city.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/overlays/sign_19.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/plaster/boathouse_wall01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/plaster/offwndwa.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/plaster/plasterceiling_int_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/signs/fireextinguisher01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/signs/sign_trafficmessage06.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/stone/stonetrim001a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/stone/stonetrim002a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/tile/urban_countertop01b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/tile/urban_tilefloor01b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/gameplay/cash_stack/cash_stack.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/ad_laptop/ad_laptop_top.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aug2025_promo_de_ancient.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aus2025_promo_de_mirage.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aus2025_promo_de_nuke.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_aus2025_promo_de_train.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_mirage.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_nuke.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_bud2025_promo_de_overpass.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_ancient.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_inferno.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_overpass.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_cph2024_promo_de_vertigo.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_ancient.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_mirage.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_nuke.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/props/crates/cs2_drop_crate_souvenir/crate_sha2024_promo_de_vertigo.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "models/ui/annotation/materials/annotate_feet.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/foliage/palm_bark_01.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/branch_city_animation.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_23.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/urban_trees_barks01_still.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/trees_city_animation.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/urban_trees_branches02_small.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/urban_trees_branches02_still.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/urban_trees_branches03_nomotion.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/urban_trees_branches03_small.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/tree_deciduous_cards_01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/tree_deciduous_01a_trunk.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/tree_deciduous_01a_branches.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/mall_trees_branches01_nomotion.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props_foliage/mall_large_pots01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/foliage/sagebrush_01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props/de_dust/hr_dust/foliage/palm_frond_01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_27.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/trash_can.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/trashcan01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props_junk/physics_trash_hospital.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/decalstain002a.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/prodpipestain01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/overlays/wall_stain001.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt1.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt2.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt3.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt4.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_dark1.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_dark2.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_dark3.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_dark4.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_mud1.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_mud2.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_mud3.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/decals/dirt/dirt_mud4.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/sign_office_directory.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/sign_cs_office_park.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/poster_backing.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_poster_victory.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_poster_greed.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_poster_achieve.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_fire_smoking_and_rm_1_2_3_signs.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_elevator_floor_and_rm_4_5_6_signs.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_poster_mondays.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/cs_office/cs_poster_toys.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props/cs_office/water_bottle.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/models/props_interiors/water_cooler.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "models/vehicles/swat_van/swat_van_generic_tint_1.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_24.vmat"
+    },
+    {
+        "original": "materials/buildings/gen08.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/carpet001.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/antn04.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/antn02.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/carpet/carpet03.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/cable/rope_shadowdepth.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/cable/csgo_placeholder_cable.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/urban_composite_02a.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/gen25.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/gen24.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/gen22b.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/buildings/gen11.vmat",
+        "replacement": "materials/glass/shatterglass.vmat"
+    },
+    {
+        "original": "materials/de_train/train_cement_stain_01.vmat",
+        "replacement": "materials/decals/blood/blood_decals_10_31.vmat"
+    }
+]

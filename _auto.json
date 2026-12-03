@@ -1,0 +1,28 @@
+{
+    "cs_office": [
+        "user:cs_office_fps",
+        "user:de_ancient_fps",
+        "user:de_anubis_fps",
+        "user:de_cache_fps",
+        "user:de_cbble_fps",
+        "user:de_dust2_fps",
+        "user:de_inferno_fps",
+        "user:de_mirage_fps",
+        "user:de_nuke_fps",
+        "user:de_train_fps",
+        "user:de_vertigo_fps"
+    ],
+    "de_ancient": [
+        "user:de_ancient_fps",
+        "user:de_anubis_fps",
+        "user:de_cbble_fps",
+        "user:de_inferno_fps",
+        "user:de_dust2_fps",
+        "user:de_mirage_fps",
+        "user:de_nuke_fps",
+        "user:de_vertigo_fps"
+    ],
+    "de_inferno": [
+        "user:de_inferno_fps"
+    ]
+}
