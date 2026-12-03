@@ -5,7 +5,7 @@ File path
 C:\nonagon\configs\material_presets
 
 
-Карты для чита Nonagon infifnity
+Карты для чита Nonagon infinity
 
 Путь к файлу 
 
